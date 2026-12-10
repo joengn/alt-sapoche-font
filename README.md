@@ -4,10 +4,7 @@
 first drawn for the *Alt Sapoche* poster series (“Thèm ăn chè hàng cân”, “Mùa thu hoạch hồng xiêm chín rộ”).
 Upper and lowercase, with complete Vietnamese. **Free for personal and commercial use** under the SIL Open Font License 1.1.
 
-**[⬇ Download the font (ZIP)](https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSapoche.zip)** · [Specimen (PDF)](specimen/AltSapoche-Specimen.pdf)
-
-![Alt Sapoche specimen](specimen/specimen-1.png)
-![Alt Sapoche specimen](specimen/specimen-2.png)
+**[⬇ Download the font (ZIP)](https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSapoche.zip)**
 
 ## What's inside
 
