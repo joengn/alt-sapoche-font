@@ -1,10 +1,10 @@
 # Alt SAPOCHE
 
-**Alt SAPOCHE** is a heavy display typeface by Joe Nguyen (joengn) · Studio Alt,
-first drawn for the *Alt SAPOCHE* poster series (“Thèm ăn chè hàng cân”, “Mùa thu hoạch hồng xiêm chín rộ”).
-Upper and lowercase, complete Vietnamese, figures and punctuation. **Free for personal and commercial use** under the SIL Open Font License 1.1.
+Alt SAPOCHE is a heavy display typeface created by Joe Nguyen and Studio Alt inspired by Vietnamese street food. It is sweet, round and dense, like the sapodilla (hồng xiêm). Built for posters and headlines, it has tight counters, flat heavy strokes and soft round bowls. Capitals and lowercase share one height, so the two rows of the alphabet can be mixed freely in one word.
 
-**[⬇ Download the font (ZIP)](https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSapoche.zip)**
+Free for personal and commercial use under the SIL Open Font License 1.1.
+
+**[⬇ Download Alt SAPOCHE (ZIP)](https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSapoche.zip)** · [Try it on fonts.studioalt.work](https://fonts.studioalt.work/sapoche/)
 
 ## What's inside
 
@@ -57,8 +57,7 @@ The font files can't be sold on their own, and modified versions can't use the n
 
 ## Tiếng Việt
 
-**Alt SAPOCHE** là kiểu chữ hiển thị nét đậm của Joe Nguyen (joengn) · Studio Alt, vẽ lần đầu cho loạt poster *Alt SAPOCHE*
-(“Thèm ăn chè hàng cân”, “Mùa thu hoạch hồng xiêm chín rộ”). Có chữ hoa, chữ thường, đầy đủ tiếng Việt, chữ số và dấu câu.
+**Alt SAPOCHE** là kiểu chữ hiển thị nét đậm của Joe Nguyen và Studio Alt, lấy cảm hứng từ món ăn đường phố Việt Nam. Ngọt, tròn và đặc như quả hồng xiêm. Dành cho poster và tiêu đề: lòng chữ hẹp, nét đậm phẳng, bụng chữ tròn mềm. Chữ hoa và chữ thường cao bằng nhau, nên hai hàng chữ có thể trộn tự do trong một từ.
 
 - **[⬇ Tải font](https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSapoche.zip)**: gồm OTF, TTF, webfont (woff2, woff, `alt-sapoche.css`) và bản mẫu (specimen).
 - **Miễn phí cho cả mục đích cá nhân và thương mại** theo giấy phép SIL Open Font License 1.1. Không được bán riêng file font; bản chỉnh sửa không được dùng tên “Alt SAPOCHE”.
