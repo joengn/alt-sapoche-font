@@ -2,7 +2,7 @@ name: Notify website
 on:
   push:
     branches: [main]
-    paths: ["AltSapoche.zip", "VERSION"]
+    paths: ["AltSAPOCHE.zip", "VERSION"]
   workflow_dispatch:
 jobs:
   notify:

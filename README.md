@@ -4,7 +4,7 @@ Alt SAPOCHE is a heavy display typeface created by Joe Nguyen and Studio Alt ins
 
 Free for personal and commercial use under the SIL Open Font License 1.1.
 
-**[⬇ Download Alt SAPOCHE (ZIP)](https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSapoche.zip)** · [Try it on fonts.studioalt.work](https://fonts.studioalt.work/sapoche/)
+**[⬇ Download Alt SAPOCHE (ZIP)](https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSAPOCHE.zip)** · [Try it on fonts.studioalt.work](https://fonts.studioalt.work/sapoche/)
 
 ## What's inside
 
@@ -59,7 +59,7 @@ The font files can't be sold on their own, and modified versions can't use the n
 
 **Alt SAPOCHE** là kiểu chữ hiển thị nét đậm của Joe Nguyen và Studio Alt, lấy cảm hứng từ món ăn đường phố Việt Nam. Ngọt, tròn và đặc như quả hồng xiêm. Dành cho poster và tiêu đề: lòng chữ hẹp, nét đậm phẳng, bụng chữ tròn mềm. Chữ hoa và chữ thường cao bằng nhau, nên hai hàng chữ có thể trộn tự do trong một từ.
 
-- **[⬇ Tải font](https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSapoche.zip)**: gồm OTF, TTF, webfont (woff2, woff, `alt-sapoche.css`) và bản mẫu (specimen).
+- **[⬇ Tải font](https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSAPOCHE.zip)**: gồm OTF, TTF, webfont (woff2, woff, `alt-sapoche.css`) và bản mẫu (specimen).
 - **Miễn phí cho cả mục đích cá nhân và thương mại** theo giấy phép SIL Open Font License 1.1. Không được bán riêng file font; bản chỉnh sửa không được dùng tên “Alt SAPOCHE”.
 - Có A–Z, a–z và đầy đủ tiếng Việt cả chữ hoa lẫn chữ thường (Ă Â Đ Ê Ô Ơ Ư, đủ năm dấu thanh). Chữ hoa dùng dạng hàng 1, chữ thường a e m n r u x y dùng dạng hàng 2; gõ hoa hoặc thường để đổi dạng.
 - Có chữ số 0–9, dấu câu, gạch nối/gạch ngang và một số ký hiệu (`+ − = × _ | / \ $ · •`). **Chưa có** `% & @ # * ~ < > { }` và ký hiệu tiền đồng.

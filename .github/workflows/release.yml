@@ -2,7 +2,7 @@ name: Release font
 on:
   push:
     branches: [main]
-    paths: ["AltSapoche.zip", "VERSION"]
+    paths: ["AltSAPOCHE.zip", "VERSION"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,7 +14,7 @@ jobs:
       - name: Read version
         id: v
         run: |
-          ver=$(unzip -Z1 AltSapoche.zip | head -1 | grep -oE '[0-9]+\.[0-9]+' | head -1 || true)
+          ver=$(unzip -Z1 AltSAPOCHE.zip | head -1 | grep -oE '[0-9]+\.[0-9]+' | head -1 || true)
           [ -n "$ver" ] || ver=$(tr -d '[:space:]' < VERSION)
           [ -n "$ver" ] || { echo "No version found"; exit 1; }
           echo "version=$ver" >> "$GITHUB_OUTPUT"
@@ -25,14 +25,14 @@ jobs:
           TAG: v${{ steps.v.outputs.version }}
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" AltSapoche.zip --clobber
+            gh release upload "$TAG" AltSAPOCHE.zip --clobber
             gh release edit "$TAG" --latest
             echo "Replaced the ZIP on $TAG"
           else
-            gh release create "$TAG" AltSapoche.zip \
+            gh release create "$TAG" AltSAPOCHE.zip \
               --target "$GITHUB_SHA" \
               --title "Alt SAPOCHE $TAG" \
-              --notes "Alt SAPOCHE typeface $TAG. Free for personal and commercial use under the SIL Open Font License 1.1. Download: https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSapoche.zip" \
+              --notes "Alt SAPOCHE typeface $TAG. Free for personal and commercial use under the SIL Open Font License 1.1. Download: https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSAPOCHE.zip" \
               --latest
             echo "Created $TAG"
           fi
