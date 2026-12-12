@@ -25,6 +25,7 @@ jobs:
           TAG: v${{ steps.v.outputs.version }}
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release view "$TAG" --json assets --jq '.assets[].name' | grep -ix 'AltSAPOCHE.zip' | grep -vx 'AltSAPOCHE.zip' | while read -r old; do gh release delete-asset "$TAG" "$old" -y; done
             gh release upload "$TAG" AltSAPOCHE.zip --clobber
             gh release edit "$TAG" --latest
             echo "Replaced the ZIP on $TAG"
