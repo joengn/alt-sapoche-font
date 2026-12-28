@@ -26,8 +26,8 @@ Install **either** the OTF **or** the TTF, not both (they share the same name).
 - Complete Vietnamese in both cases: Ă Â Đ Ê Ô Ơ Ư with all five tones.
 - Combining marks with mark positioning, so text typed with separate (decomposed) accents also stacks correctly.
 - Figures 0–9 and punctuation: `. , : ; ! ? ¡ ¿ “ ” ‘ ’ ‚ „ ' " … ( ) [ ]`, dashes `- – —` and `· • + − = × _ | / \ $`.
-- Kerning: 1,712 class pairs, checked for clear space, including Vietnamese accents and horns.
-- **Not yet included:** `% & @ # * ~ < > { }` and currency signs other than `$` (no đồng sign yet).
+- Signs: `` # % & * < > @ ^ ` { } ~ ``, currency `₫ € £ ¥ ¢ ¤`, text signs `§ ¶ † ‡ ¦ ° © ® ™ ª º № ‰ ‹ › « »`, maths `± ÷ ≈ ≠ ≤ ≥ ¬`, small figures and fractions `¹ ² ³ ¼ ½ ¾`, arrows `← ↑ → ↓ ↖ ↗ ↘ ↙`.
+- Kerning: 2,020 class pairs, checked for clear space, including Vietnamese accents and horns.
 
 ## Stylistic set
 
@@ -62,7 +62,7 @@ The font files can't be sold on their own, and modified versions can't use the n
 - **[⬇ Tải font](https://github.com/joengn/alt-sapoche-font/releases/latest/download/AltSAPOCHE.zip)**: gồm OTF, TTF, webfont (woff2, woff, `alt-sapoche.css`) và bản mẫu (specimen).
 - **Miễn phí cho cả mục đích cá nhân và thương mại** theo giấy phép SIL Open Font License 1.1. Không được bán riêng file font; bản chỉnh sửa không được dùng tên “Alt SAPOCHE”.
 - Có A–Z, a–z và đầy đủ tiếng Việt cả chữ hoa lẫn chữ thường (Ă Â Đ Ê Ô Ơ Ư, đủ năm dấu thanh). Chữ hoa dùng dạng hàng 1, chữ thường a e m n r u x y dùng dạng hàng 2; gõ hoa hoặc thường để đổi dạng.
-- Có chữ số 0–9, dấu câu, gạch nối/gạch ngang và một số ký hiệu (`+ − = × _ | / \ $ · •`). **Chưa có** `% & @ # * ~ < > { }` và ký hiệu tiền đồng.
+- Có chữ số 0–9, dấu câu, gạch nối/gạch ngang và ký hiệu: `` # % & * < > @ ^ ` { } ~ ``, tiền tệ `₫ € £ ¥ ¢ ¤ $`, `§ ¶ † ‡ ° © ® ™ № ‰ ‹ › « »`, toán học, phân số `¼ ½ ¾` và mũi tên `← ↑ → ↓ ↖ ↗ ↘ ↙`.
 - **ss01 “Curved-leg”:** K k R r dùng dạng chân cong. Bật trong Figma (Type settings › Details › Stylistic sets), Adobe (bảng OpenType) hoặc CSS `font-feature-settings: "ss01"`.
 - Cài đặt: macOS bấm đúp file OTF rồi chọn **Install Font** (gỡ bản cũ trước); Windows chuột phải › **Install**. Chỉ cài **một** trong hai bản OTF hoặc TTF. Khởi động lại phần mềm thiết kế sau khi cài.
 
