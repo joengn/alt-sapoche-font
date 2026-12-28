@@ -27,7 +27,7 @@ Install **either** the OTF **or** the TTF, not both (they share the same name).
 - Combining marks with mark positioning, so text typed with separate (decomposed) accents also stacks correctly.
 - Figures 0–9 and punctuation: `. , : ; ! ? ¡ ¿ “ ” ‘ ’ ‚ „ ' " … ( ) [ ]`, dashes `- – —` and `· • + − = × _ | / \ $`.
 - Signs: `` # % & * < > @ ^ ` { } ~ ``, currency `₫ € £ ¥ ¢ ¤`, text signs `§ ¶ † ‡ ¦ ° © ® ™ ª º № ‰ ‹ › « »`, maths `± ÷ ≈ ≠ ≤ ≥ ¬`, small figures and fractions `¹ ² ³ ¼ ½ ¾`, arrows `← ↑ → ↓ ↖ ↗ ↘ ↙`.
-- Kerning: 2,020 class pairs, checked for clear space, including Vietnamese accents and horns.
+- Kerning: 2,018 class pairs, checked for clear space, including Vietnamese accents and horns.
 
 ## Stylistic set
 
